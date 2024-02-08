@@ -18,7 +18,7 @@ ___
   
 ___
 
-## Guides:
+## Documentation:
 
 ### File structure
 

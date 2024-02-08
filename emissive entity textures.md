@@ -18,7 +18,10 @@ ___
 
 ___
 
-## Description
+# Documentation:
+
+___
+## Details
 
 - Emissive textures allow parts of an entity's texture to glow / be emissive, as shown in the image above
 - An emissive texture is a seperate overlaying texture for the entity with only the glowing pixels present. *(e.g. the red eyes in the zombie pictured above)*
