@@ -12,7 +12,7 @@ ___
 
 - ETF supports all OptiFine random entity texture properties such as `biome`, `name`, `height` etc.
 - ETF also adds extra random texture features that OptiFine does not have. Including:
-  - more properties such as `blocks`, `teams`, `distanceFromPlayer`, `creeperCharged`, `statusEffect` and many more detailed further in [etf_random_entites.properties](random_entities.properties).
+  - more properties such as `blocks`, `teams`, `distanceFromPlayer`, `creeperCharged`, `statusEffect` and many more detailed further in [etf_random_entites.properties](https://github.com/Traben-0/Entity_Texture_Features/blob/master/.github/README-assets/random_entities.properties).
   - the variation of modded entity textures.
   - the variation of certain block entity textures, such as chests and beds.
   
@@ -32,7 +32,7 @@ ___
 - The random textures must be named after this format: `TextureName#.png`, with `#` being any number that should start from **2**.
 
 - A `TextureName.properties` file can be placed alongside these random textures to determine special cases for different random textures to be selected.
-  This properties file must support the [ETF/OptiFine format](random_entities.properties) and if one isn't present,
+  This properties file must support the [ETF/OptiFine format](https://github.com/Traben-0/Entity_Texture_Features/blob/master/.github/README-assets/random_entities.properties) and if one isn't present,
   the game will instead pick randomly from the available random textures present. When picked randomly, the random textures must contain numbers in sequence from `2` -> however many there are. If there are any gaps, then textures after the gap will be ignored
 
 - The properties file functions exactly like OptiFine and if a specific entity does not match any of the conditions in the properties file it will default to the vanilla texture.
@@ -100,7 +100,7 @@ ___
   - `language`
   - as well as expanding the regular optifine properties.
 
-- These and the rest of the properties added by ETF are documented with examples [here](random_entities.properties)
+- These and the rest of the properties added by ETF are documented with examples [here](https://github.com/Traben-0/Entity_Texture_Features/blob/master/.github/README-assets/random_entities.properties)
 
 - Certain properties in the .properties file will update the mob's texture based on the texture update speed setting. These properties are:<br />
     - `name`
@@ -145,7 +145,7 @@ ETF adds a new type of property that can be placed in an entities .properties fi
 
 These properties do not get numbered *(like biomes.1)* and simply affect the rendering of all variants of the entity.
 
-Documentation and examples can be found [here](random_entities.properties).
+Documentation and examples can be found [here](https://github.com/Traben-0/Entity_Texture_Features/blob/master/.github/README-assets/random_entities.properties).
 
 #### Entity brightness override
 <img src="https://github.com/Traben-0/Entity_Texture_Features/raw/master/.github/README-assets/brightness_override.png" alt="brightness_override" width="350">
